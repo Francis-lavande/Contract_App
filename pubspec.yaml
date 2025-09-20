@@ -1,0 +1,159 @@
+name: contact_app
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+version: 1.0.0+1
+
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  collection:
+  provider: 6.1.2
+  intl:
+  flutter_bloc: ^8.1.6
+  equatable: ^2.0.5
+  gap: ^3.0.1
+  go_router: ^14.6.0
+  flutter_config_plus: ^1.1.1
+  easy_localization:
+  dio: ^5.7.0
+  http: ^1.2.2
+  flutter_secure_storage: ^9.2.2
+  hive_flutter: ^2.0.0-dev
+  webview_flutter: 4.8.0
+  flutter_svg: 2.0.9
+  injectable: ^2.3.0
+  #Setup notification:
+  firebase_core: ^2.32.0
+  firebase_messaging: 14.7.9
+  firebase_crashlytics: 3.4.8
+  flutter_local_notifications: 18.0.1
+  #  flutter_app_badger: 1.5.0
+  flutter_inappwebview: 5.8.0
+  uuid: ^4.5.1
+  timezone: ^0.10.0
+  get_it: ^7.7.0
+  pull_to_refresh: ^2.0.0
+  visibility_detector: ^0.4.0+2
+  event_bus: ^2.0.1
+  bloc: ^8.1.4
+  flutter_html: ^3.0.0-beta.2
+  html: ^0.15.4
+  flutter_html_iframe: 3.0.0-beta.2
+  flutter_html_svg: 3.0.0-beta.2
+  flutter_html_table: 3.0.0-beta.2
+  html_unescape: 2.0.0
+  cached_network_image: 3.4.0
+  fl_chart: ^0.69.0
+  url_launcher: ^6.3.1
+  share_plus: 10.0.0
+  shared_preferences: 2.2.3
+  carousel_slider: ^4.2.1
+  decimal: ^2.3.3
+  vibration: 3.1.3
+  another_flushbar: 1.12.30
+  device_info_plus: 10.1.2
+  pinput: ^5.0.0
+  bot_toast: ^4.1.3
+  expandable: ^5.0.1
+  flutter_easyloading: ^3.0.5
+  isar: 3.1.0+1
+  isar_flutter_libs: 3.1.0+1
+  path_provider: ^2.1.4
+  #  pdfrx_fork: ^0.0.3
+  local_auth: 2.3.0
+  network_info_plus: 6.0.1
+  calendar_date_picker2: ^0.5.3
+  flutter_pdfview:
+  win32: ^5.5.0
+  animated_text_kit: 4.2.3
+  lottie: 3.1.3
+  scroll_loop_auto_scroll: ^0.0.5
+  interactive_chart: ^0.3.6
+  qr_flutter: ^4.1.0
+  vietqr_flutter: ^1.0.1
+  firebase_auth: ^4.20.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  build_runner: 2.4.9
+  flutter_gen_runner: 5.3.2
+  isar_generator: 3.1.0+1
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/png/
+    - assets/svg/
+    - assets/color/
+    - assets/file/
+#  fonts:
+#    - family: Inter
+#      fonts:
+#        - asset: assets/fonts/inter/Inter-Italic.ttf
+#          style: italic
+#        - asset: assets/fonts/inter/Inter-Light.ttf
+#          style: normal
+#          weight: 300
+#        - asset: assets/fonts/inter/Inter-Regular.ttf
+#          style: normal
+#          weight: 400
+#        - asset: assets/fonts/inter/Inter-Medium.ttf
+#          style: normal
+#          weight: 500
+#        - asset: assets/fonts/inter/Inter-SemiBold.ttf
+#          style: normal
+#          weight: 600
+#        - asset: assets/fonts/inter/Inter-Bold.ttf
+#          style: normal
+#          weight: 700
+#    - family: OpenSans
+#      fonts:
+#        - asset: assets/fonts/open_sans/OpenSans-Italic.ttf
+#          style: italic
+#        - asset: assets/fonts/open_sans/OpenSans-Light.ttf
+#          style: normal
+#          weight: 300
+#        - asset: assets/fonts/open_sans/OpenSans-Regular.ttf
+#          style: normal
+#          weight: 400
+#        - asset: assets/fonts/open_sans/OpenSans-Medium.ttf
+#          style: normal
+#          weight: 500
+#        - asset: assets/fonts/open_sans/OpenSans-SemiBold.ttf
+#          style: normal
+#          weight: 600
+#        - asset: assets/fonts/open_sans/OpenSans-Bold.ttf
+#          style: normal
+#          weight: 700
+#    - family: Pacifico
+#      fonts:
+#        - asset: assets/fonts/pacifico/Pacifico-Regular.ttf
+#          style: normal
+
+flutter_gen:
+  output: lib/generated/
+
+  integrations:
+    flutter_svg: true
+    flare_flutter: false
+    rive: false
+    lottie: true
+
+  assets:
+    outputs:
+      enabled: true
+      style: dot-delimiter
+      package_parameter_enabled: false
+
+  fonts:
+    enabled: true
+
+  colors:
+    enabled: true
+    inputs:
+      - assets/color/colors.xml

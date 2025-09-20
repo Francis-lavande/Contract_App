@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="unSelectTabBar">#595E67</color>
+    <color name="blueBottom">#00B0FB</color>
+
+    <color name="bgLight">#FFFFFF</color>
+    <color name="textLight">#0C0F14</color>
+    <color name="greenLight" type="material">#3FA430</color>
+    <color name="redLight">#E62E05</color>
+    <color name="redNegativeLight">#E62E05</color>
+    <color name="yellowLight">#DEA700</color>
+    <color name="yellowLightBg">#FEFDF0</color>
+    <color name="blueLight">#00B0FB</color>
+    <color name="violetLight">#C726FF</color>
+    <color name="grayLight">#F4F5F7</color>
+    <color name="separateLight">#F0F0F0</color>
+    <color name="borderLight">#D6D6D6</color>
+    <color name="greyLight">#D6D6D6</color>
+    <color name="textBodyLight">#737373</color>
+    <color name="blueLight">#E7F3FD</color>
+    <color name="greenBgLight">#ECF6EA</color>
+    <color name="greenSurfaceLight">#ECF6EA</color>
+    <color name="buttonKeyboardLight">#FFFFFF</color>
+    <color name="bgKeyboardLight">#D6D6D6</color>
+    <color name="blueSurfaceLight">#E7F3FD</color>
+    <color name="tabItemBgColor">#2E2E2E</color>
+    <color name="tabItemBgLight">#FFFFFF</color>
+
+    <color name="lightGrayLight">#999999</color>
+    <color name="lightGrayDark">#777777</color>
+
+    <!--    <color name="bgDark">#0C0F14</color>-->
+    <color name="bgDark">#1E1E1E</color>
+    <color name="textDark">#FFFFFF</color>
+    <color name="greenDark" type="material">#00C805</color>
+    <color name="redDark">#FB4436</color>
+    <color name="redNegativeDart">#E62E05</color>
+    <color name="yellowDark">#FEE715</color>
+    <color name="yellowDarkBg">#383838</color>
+    <color name="blueDark">#31C1FF</color>
+    <color name="violetDark">#F14FFF</color>
+    <color name="grayDark">#2C2C2C</color>
+    <color name="separateDark">#424242</color>
+    <color name="borderDark">#525252</color>
+    <color name="greyDark">#5C5C5C</color>
+    <color name="textBodyDark">#AEAEAE</color>
+    <color name="blueLight">#263847</color>
+    <color name="greenBgDark">#2D4528</color>
+    <color name="greenSurfaceDark">#262626</color>
+    <color name="buttonKeyboardDark">#3a3c51</color>
+    <color name="bgKeyboardDark">#000000</color>
+    <color name="blueSurfaceDart">#262626</color>
+    <color name="tabItemBgDart">#2E2E2E</color>
+
+    <!--    <color name="greenLight" type="material">#306F42</color>-->
+    <!--    <color name="greenDark" type="material">#00C805</color>-->
+    <!--    <color name="yellowLight">#FDC10B</color>-->
+</resources>
